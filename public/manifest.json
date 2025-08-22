@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Pathfinder Agent by BuildUp (Demo)",
+  "description": "Enhance your learning journey with AI-driven problem-solving! BuildUp Learning Assistant provides personalized, real-world challenges for students, promoting hands-on skill development through problem-based learning. Perfect for students focused on mastering critical thinking and problem-solving in a safe, guided environment.",
+  "version": "1.0",
+  "permissions": ["activeTab", "storage"],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "externally_connectable": {
+    "matches": ["*://*.buildup.am/*"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "https://edu-ai.buildup.am/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "asset-manifest.json",
+        "index.html",
+        "static/media/*.ttf",
+        "static/js/*.js",
+        "static/css/*.css",
+        "icon128.png",
+        "icon48.png",
+        "listener.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; media-src https://www.youtube.com https://www.youtube-nocookie.com"
+  }
+}

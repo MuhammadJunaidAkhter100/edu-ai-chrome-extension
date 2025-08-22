@@ -1,0 +1,44 @@
+.hover-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 9px;
+  color: #000000;
+  background-color: #ecfb70;
+  padding: 2px 8px;
+  height: 26px;
+  border-radius: 4px;
+  position: absolute;
+  width: max-content;
+  top: 0;
+  right: 40px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: none; /* Initially hidden */
+}
+
+/* Add other CSS classes as needed */
+.draggable-container {
+  cursor: pointer;
+  position: fixed;
+  z-index: 9999999;
+  top: calc(50% - 32px);
+  right: 0;
+}
+
+.img-icon {
+  width: 34px;
+  height: 26px;
+  opacity: 0.4;
+  object-fit: contain;
+}
+
+.img-cross {
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  top: -7px;
+  left: -3px;
+  display: none;
+}
